@@ -513,9 +513,6 @@ class DesignatedLands(object):
                         self.config["db_url"],
                         "--schema",
                         "public",
-                        # be conservative, make just one request at a time
-                        "--max_workers",
-                        "1",
                         "--table",
                         source["src"],
                     ]
